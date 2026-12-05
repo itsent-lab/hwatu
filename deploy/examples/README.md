@@ -2,6 +2,8 @@
 
 이 디렉터리의 파일은 GitHub에 공개할 수 있도록 예시 도메인, 예시 계정과 예시 설치 경로만 사용합니다. 실제 운영 설정은 상위 `deploy/`의 별도 경로에 만들며 Git에서 제외됩니다.
 
+기존 가족화투 운영 서버는 종료했습니다. 아래 예제는 별도 환경에 배포할 때 참고할 수 있습니다.
+
 ## 사용 순서
 
 1. `services/api/appsettings.Production.example.json`을 `services/api/appsettings.Production.json`으로 복사합니다.
